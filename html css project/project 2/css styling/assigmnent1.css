@@ -1,0 +1,448 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* sharing content */
+.contex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contex h1{
+    color: #001931;
+    font-weight: bold;
+}
+.contex p{
+    color: #627382;
+    font-size: 16px;
+
+}
+/* sharing content */
+
+body{
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    width: 1600px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    align-items: center;
+    height: 92px;
+}
+
+nav .menu{
+    list-style: none;
+    display: flex;
+    gap: 32px;
+}
+
+nav .menu a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: #000000;
+}
+
+nav .btn{
+    width: 164px;
+    height: 44px;
+    background-color: #469165;
+    color: #FFFFFF;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+.banner_section{
+    height: 674px;
+    background: url(../assets/hero-bg.png);
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner_section .banner_container{
+    width: 1360px;
+    height: 379px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.Early_Access_Now_Open{
+    width: 229px;
+    height: 35px;
+    border-radius: 20px;
+    border: none;
+    background-color: #FFFFFF;
+    color: #469165;
+    font-size: 16px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:5px;
+    margin-bottom: 16px;
+}
+
+.circle1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    height: 16px;
+    width: 16px;
+    background-color: rgb(70,145,101, 20%);
+}
+
+.circle2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    height: 12px;
+    width: 12px;
+    background-color:rgb(70,145,101, 40%);
+}
+
+.circle3{
+    border-radius: 50%;
+    height: 6px;
+    width: 6px;
+    background-color:rgb(70,145,101);
+}
+
+.banner_section #banner_heading_1{
+    font-size: 72px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+.banner_section #banner_heading_2{
+    font-size: 72px;
+    font-weight: bold;
+    color: #30B868;
+    margin-bottom: 16px;
+}
+
+.banner_container .banner_contex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.banner_contex p{
+    font-size: 18px;
+    font-weight: 400px;
+    color: #FFFFFF;
+    line-height: 24px;
+}
+.buttons{
+    display: flex;
+    margin-top: 32px;
+    gap: 16px;
+}
+.buttons .StartBuildingYourVault_button{
+    background-color: #469165;
+    color: #FFFFFF;
+    width: 251px;
+    height: 52px;
+    padding-bottom: 12px 16px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.buttons .SeeHowItWorks_button{
+    background-color: transparent;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+    width: 198px;
+    height: 52px;
+    padding-bottom: 12px 16px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.buttons .StartBuildingYourVault_button:hover{
+    background-color: transparent;
+    border: 1px solid #FFFFFF;
+}
+
+.buttons .SeeHowItWorks_button:hover{
+    background-color: #469165;
+    border: none;
+}
+
+.note_section .contex h1{
+    font-size: 48px;
+    font-weight: bold;
+    color: #001931;
+    margin: 16px;
+}
+
+.note_section .contex p{
+    font-weight: 400;
+    color: #627382;
+}
+
+.note_card{
+    margin: 44px 120px 0px;
+    display: flex;
+    justify-content: center;
+    justify-content:space-around;
+}
+
+.note_card .card{
+    width: 322px;
+    height: 300px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.08);
+}
+
+.note_card .card .card_image{
+    background-color: #F95555;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.note_card .card .card_image img{
+    width:32px;
+    height: 32px;
+}
+
+.note_card .card h4{
+    color: #001931;
+    font-weight: 600;
+    font-size: 24px;
+    text-align: center;
+}
+
+.note_card .card p{
+    color: #627382;
+    font-weight: 400;
+    font-size: 16px;
+    margin: 0 24px;
+    text-align: center;
+}
+
+.brain_section{
+    height: 840px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+
+.brain_section_container .brain_section_image{
+    width: 600px;
+    height: 600px;
+    border: 12px;
+}
+
+.brain_section_container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.brain_section_contex{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.brain_section_contex span{
+    color: #469165;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.brain_section_contex h1{
+    color: #001931;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.brain_section_contex p{
+    font-size: 16px;
+    font-weight: 400;
+    height: 60px;
+    color: #627382;
+    margin-bottom: 40px;
+}
+
+.brain_section_contex ul li{
+    list-style: none;
+}
+
+.EarlyAccess_Section{
+    height: 506px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.EarlyAccess_Section .EarlyAccess_Section_container{
+    width: 1360px;
+    height: 384px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #F7F6F2;
+    border-radius: 12px;
+}
+.EarlyAccess_Section_container .contex{
+    margin-bottom: 24px;
+}
+.EarlyAccess_Section_container .contex h1{
+    font-size: 40px;
+}
+
+.EarlyAccess_Section_container .contex p{
+    text-align: center;
+    color: #627382;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.EarlyAccess_Section_container p{
+    color: #627382;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.EarlyAccess_Section_container .GetEarlyAccess_button{
+    width: 194px;
+    height: 52px;
+    background-color: #469165;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #FFFFFF;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+    cursor: pointer;
+}
+
+.footer_section{
+    height: 348px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 80px;
+    background-color: #001931;
+}
+
+.footer_section .footer_head{
+    width: 1360px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer_head .footer_logo{
+    width: 139px;
+    height: 60px;
+}
+
+ .footer_section .footer_head .SocialMediaLink{
+    width: 220px;
+    height: 64px;
+} 
+
+.SocialMediaLink p{
+    font-size: 20px;
+    font-weight: 500;
+    color: #FFFFFF;
+    margin-bottom: 16px;
+}
+.twitter{
+    width: 20px;
+    height: 20px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+}
+
+
+.linkedin{
+    width: 20px;
+    height: 20px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.facebook{
+    width: 20px;
+    height: 20px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.links img{
+    width: 20px;
+    height: 20px;
+    
+}
+
+.links{
+    display: flex;
+    gap: 18px;
+}
+.copyright_section{
+    width: 1360px;
+    height: 54px;
+    border-top: 0.5px solid rgb(229,231,235);
+    
+}
+
+.copyright_section p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #FAFAFA;
+    text-align: center;
+    margin-top: 30px;
+}
